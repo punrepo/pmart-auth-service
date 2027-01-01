@@ -1,3 +1,3 @@
 # pmart-auth-service
 auth service
-This cover authentication details
+This covers user's authentication flow.
